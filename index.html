@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brody A. Banks | Resume</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+@page{size:Letter;margin:.4in}
+:root{--page:#2a333a;--paper:#f8f7f4;--ink:#1d252b;--text:#3b454c;--muted:#6a767e;--line:#cfd3d4;--chip:#e9ecee;--navy:#1f3a4d;--brass:#a97f2f;--on-navy:#f8f7f4;--pop:#fff;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#0d1114;--paper:#182026;--ink:#eef1f2;--text:#c5ced3;--muted:#8d9aa2;--line:#2f3b43;--chip:#222d35;--navy:#0f232f;--brass:#d2a64b;--pop:#222d35;color-scheme:dark}}
+:root[data-theme="dark"]{--page:#0d1114;--paper:#182026;--ink:#eef1f2;--text:#c5ced3;--muted:#8d9aa2;--line:#2f3b43;--chip:#222d35;--navy:#0f232f;--brass:#d2a64b;--pop:#222d35;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html,body{margin:0}
+body{font:400 15px/1.55 Georgia,"Times New Roman",serif;color:var(--text);padding:40px 16px;display:flex;justify-content:center;
+background-color:var(--page);background-image:url("background.jpg"),repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 14px);background-size:cover;background-attachment:fixed}
+.resume{width:min(8.5in,100%);background:var(--paper);box-shadow:0 18px 50px rgba(0,0,0,.45);overflow:hidden}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+a{color:inherit}
+.sans,.title,.contact,.btn,.stitle,.list,.job,.chip,.edu,.foot{font-family:"Bricolage Grotesque",Arial,sans-serif}
+.header{display:flex;align-items:center;gap:28px;padding:36px 44px;background:var(--navy);color:var(--on-navy);border-bottom:5px solid var(--brass)}
+.photo{position:relative;flex:none;width:140px;height:140px;border-radius:50%;border:4px solid var(--brass);overflow:hidden;background:#2f5168;display:grid;place-items:center;font:800 2.6rem "Bricolage Grotesque",sans-serif;color:var(--on-navy)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
+h1{margin:0;font:800 clamp(2rem,5vw,2.9rem)/1 "Bricolage Grotesque",Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.title{margin-top:8px;font-size:.95rem;letter-spacing:.08em;color:#e0c383}
+.contact{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font-size:.9rem}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.contact a:hover{border-color:#e0c383}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.btn{font-size:.85rem;font-weight:600;padding:9px 16px;border-radius:3px;border:1px solid #e0c383;background:#e0c383;color:#1d252b;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--on-navy)}
+.btn:hover{filter:brightness(1.08)}
+.sec{padding:22px 44px 4px}
+.stitle{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:.9rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stitle{color:var(--brass)}}
+:root[data-theme="dark"] .stitle{color:var(--brass)}
+.stitle::before{content:"";width:10px;height:10px;background:var(--brass);flex:none}
+.stitle::after{content:"";flex:1;height:1px;background:var(--line)}
+.summary{margin:0;font-size:1.02rem;line-height:1.6;color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 44px 0}
+.stat{border-top:3px solid var(--brass);padding-top:8px;font-family:"Bricolage Grotesque",sans-serif}
+.stat b{display:block;font-size:1.5rem;color:var(--ink);line-height:1.1}
+.stat span{font-size:.82rem;color:var(--muted)}
+.cols{display:grid;grid-template-columns:2.2fr 3.8fr;gap:26px;padding:0 44px}
+.left{border-right:1px solid var(--line);padding-right:22px}
+.cols .sec{padding-left:0;padding-right:0}
+.list{list-style:none;margin:0;padding:0;font-size:.9rem}
+.list li{position:relative;padding-left:14px;margin-bottom:6px}
+.list li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:var(--brass)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{position:relative;background:var(--chip);color:var(--ink);padding:5px 9px;border-radius:3px;font-size:.8rem;cursor:default}
+.chip::after{content:attr(data-def);position:absolute;left:0;top:calc(100% + 6px);width:210px;padding:9px 11px;background:var(--pop);color:var(--text);border:1px solid var(--line);border-radius:4px;box-shadow:0 8px 22px rgba(0,0,0,.25);font-size:.78rem;line-height:1.4;opacity:0;visibility:hidden;transition:opacity .15s;z-index:20;pointer-events:none}
+.chip:hover,.chip:focus{background:var(--navy);color:var(--on-navy)}
+.chip:hover::after,.chip:focus::after{opacity:1;visibility:visible}
+.edu{font-size:.9rem}.edu b{display:block;color:var(--ink)}.edu span{color:var(--muted)}
+.job{margin-bottom:16px;break-inside:avoid}
+.jh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.job h3{margin:0;font-size:1rem;color:var(--ink)}
+.date{font-size:.82rem;color:var(--muted);white-space:nowrap}
+.now{background:var(--brass);color:#fff;font-size:.7rem;font-weight:600;padding:1px 7px;border-radius:99px;margin-left:6px;vertical-align:middle}
+.org{font-size:.85rem;color:var(--muted)}
+.job ul{margin:6px 0 0 16px;padding:0}.job li{margin-bottom:3px;font-size:.88rem;line-height:1.4}
+.job.cur{border-left:4px solid var(--brass);padding-left:12px}
+.why{margin:20px 44px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why p{margin:0 0 8px;font-size:.95rem}.why p:last-child{margin:0}
+.foot{padding:14px 44px;text-align:center;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+#toast{position:fixed;left:50%;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#1d252b;color:#fff;padding:9px 16px;border-radius:6px;font:600 .85rem "Bricolage Grotesque",sans-serif;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+@media (max-width:700px){body{padding:0;display:block;background-attachment:scroll}.header{flex-direction:column;text-align:center;padding:28px 20px}.contact,.btns{justify-content:center}.sec,.why{padding-left:20px;padding-right:20px}.why{margin:20px 0 0;padding-left:20px}.stats{grid-template-columns:1fr 1fr;margin:18px 20px 0}.cols{display:block;padding:0 20px}.left{border:0;padding:0}.chip::after{display:none}.jh{flex-direction:column;gap:2px}.job ul{margin-left:18px}}
+@media print{body{background:#fff;padding:0;display:block}.resume{box-shadow:none;width:100%}.btns,#toast{display:none}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="resume">
+<header class="header">
+<div class="photo" aria-hidden="false"><span>BB</span><img src="headshot.jpg" alt="Brody A. Banks" onerror="this.remove()"></div>
+<div>
+<h1>Brody A. Banks</h1>
+<div class="title">Housing Advocate | Sales &amp; Lender Partnerships</div>
+<div class="contact"><span>Provo, Utah</span><a href="tel:+17252643110">(725) 264-3110</a><a href="mailto:Banksbrody257@gmail.com?subject=Opportunity%20for%20Brody%20Banks">Banksbrody257@gmail.com</a></div>
+<div class="btns">
+<a class="btn" id="dl" href="banks_resume.pdf" download="banks_resume.pdf">Download resume PDF</a>
+<button class="btn alt" id="theme" type="button">Switch theme</button>
+</div>
+</div>
+</header>
+
+<section class="sec">
+<div class="stitle">Professional Summary</div>
+<p class="summary">Economics student at Brigham Young University and current Housing Advocate who builds partnerships with lenders and teaches homebuyers to use down payment and closing cost assistance. Previously a top 1% solar sales representative who led a team of 12 and personally sold over $2 million. Fluent in Spanish, disciplined under pressure, and experienced in wildland firefighting, mixed martial arts, and cross-cultural service.</p>
+</section>
+<div class="stats"><div class="stat"><b>$2M+</b><span>solar sold personally</span></div><div class="stat"><b>Top 1%</b><span>sales at Solar Pros</span></div><div class="stat"><b>12</b><span>person team led</span></div><div class="stat"><b>3</b><span>languages</span></div></div>
+
+<div class="cols">
+<aside class="left">
+<section class="sec"><div class="stitle">Education</div>
+<div class="edu"><b>Brigham Young University</b><span>Major: Economics</span></div></section>
+
+<section class="sec"><div class="stitle">Core Strengths</div>
+<ul class="list"><li>Sales &amp; negotiation</li><li>Lender and partner outreach</li><li>Training &amp; certification</li><li>Homebuyer education</li><li>Team leadership</li><li>Financial analysis</li></ul></section>
+
+<section class="sec"><div class="stitle">Skills</div>
+<div class="chips">
+<span class="chip" tabindex="0" data-def="Selling through needs discovery and trust, then negotiating terms that work for both sides.">Consultative Selling</span>
+<span class="chip" tabindex="0" data-def="Building lasting relationships with lenders, loan officers, and real estate professionals.">Partnerships</span>
+<span class="chip" tabindex="0" data-def="Teaching professionals program guidelines and FHA requirements so they can originate qualified loans.">Training</span>
+<span class="chip" tabindex="0" data-def="Led and managed a team of 12 at Solar Pros while still selling.">Team Leadership</span>
+<span class="chip" tabindex="0" data-def="Explaining financial options clearly so clients can make confident decisions.">Client Education</span>
+<span class="chip" tabindex="0" data-def="Fluent Spanish, built over 24 months of full-time service in Chile.">Bilingual</span>
+<span class="chip" tabindex="0" data-def="Staying composed and making quick calls in high-risk or high-pressure settings.">Decision-Making</span>
+<span class="chip" tabindex="0" data-def="Resolving disputes fairly, developed as a youth sports referee.">Conflict Resolution</span>
+</div></section>
+
+<section class="sec"><div class="stitle">Languages</div>
+<ul class="list"><li>English</li><li>Spanish (fluent)</li><li>Portuguese</li></ul></section>
+
+<section class="sec"><div class="stitle">Certifications</div>
+<ul class="list"><li>CPR &amp; First Aid</li><li>Firefighting</li><li>ServSafe Food Handler</li></ul></section>
+</aside>
+
+<main>
+<section class="sec"><div class="stitle">Professional Experience</div>
+
+<div class="job cur"><div class="jh"><h3>Housing Advocate<span class="now">Current</span></h3><span class="date">2025 – Present</span></div><div class="org">Attainable Housing Advocates</div>
+<ul><li>Build strategic partnerships with mortgage lenders, loan officers, and real estate professionals to expand access to affordable homeownership programs.</li><li>Train and certify lending professionals on program guidelines, FHA requirements, and best practices.</li><li>Develop and run outreach strategies that create new business with lending partners across multiple markets.</li><li>Educate homebuyers and homeowners on down payment and closing cost assistance programs.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>Car Salesman</h3><span class="date">2025</span></div><div class="org">Sky Ford of Provo</div>
+<ul><li>Consistently outperformed sales goals and ranked among the dealership's top sales professionals with a high closing ratio.</li><li>Generated new business through prospecting, referrals, and follow-up.</li><li>Negotiated vehicle purchases, financing, and trade-in values to maximize profitability and satisfaction.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>Solar Sales Representative</h3><span class="date">2023 – 2025</span></div><div class="org">Solar Pros</div>
+<ul><li>Personally sold over $2 million of solar products and finished in the top 1% of sales.</li><li>Led and managed a team of 12 while continuing to sell.</li><li>Educated homeowners on the financial and environmental benefits of solar and tailored solutions to their needs.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>Wildland Firefighter</h3></div><div class="org">Outback Firefighting Inc.</div>
+<ul><li>Served on an initial attack crew, responding to and suppressing wildfires across diverse terrain.</li><li>Operated chainsaws, hand tools, and heavy equipment to build fire lines.</li><li>Sustained peak fitness in extreme conditions and worked in high-risk, team-oriented environments.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>MMA Fighter &amp; Training Assistant</h3><span class="date">Aug – Dec 2024</span></div><div class="org">Tiger Muay Thai, Thailand</div>
+<ul><li>Assisted in training professional fighters and built discipline, adaptability, and endurance.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>LDS Missionary</h3><span class="date">2021 – 2023</span></div><div class="org">The Church of Jesus Christ of Latter-day Saints, Chile</div>
+<ul><li>Served 24 months full time, became fluent in Spanish, and worked in cross-cultural environments.</li><li>Led and mentored peers, organized community service, and developed effective teaching strategies.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>Crew Member</h3><span class="date">2020 – 2021</span></div><div class="org">Raising Cane's</div>
+<ul><li>Kept service efficient and high quality in a high-volume restaurant during the COVID-19 pandemic.</li></ul></div>
+
+<div class="job"><div class="jh"><h3>Youth Sports Referee</h3><span class="date">2019 – 2022</span></div><div class="org">City of Henderson Sports Department</div>
+<ul><li>Officiated youth games across multiple sports, enforcing rules and resolving conflicts with players, coaches, and parents.</li></ul></div>
+</section>
+
+<section class="sec"><div class="stitle">Projects &amp; Interests</div>
+<div class="job"><div class="jh"><h3>Dawn of Men</h3></div><div class="org">Completed novel, seeking publication</div>
+<ul><li>Dystopian fiction exploring leadership, destiny, and survival, with extensive world-building.</li></ul></div>
+<div class="job"><ul style="margin-left:0;list-style:none"><li>Agema Fight Team (MMA) and chess club</li><li>History and archaeology, including ancient limestone construction</li><li>Philosophy and aesthetics, studying under Dr. Travis Anderson</li></ul></div>
+</section>
+</main>
+</div>
+
+<section class="why"><div class="stitle">Why Brody</div>
+<p>Brody pairs a proven sales record with a teaching mindset. He earns trust quickly, explains complex financial programs plainly, and follows through with partners and clients.</p>
+<p>Years of leading a team, working in the field, and serving abroad have made him steady under pressure, adaptable, and ready to take on responsibility.</p></section>
+<footer class="foot">Brody A. Banks · Housing · Sales · Leadership</footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+document.getElementById('theme').onclick=function(){
+var r=document.documentElement,d=r.getAttribute('data-theme')?r.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+r.setAttribute('data-theme',d?'light':'dark')};
+</script>
+</body>
+</html>
